@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/miestilo.css">
+    <title>Contacto</title>
+</head>
+<body>
+    <header>
+        <h1>Contacto</h1>
+        <nav>
+            <ul class="navegacion">
+                <li><a href="curriculum.html">Currículum</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section>
+        <h2>Comunicate conmigo</h2>
+        <form action="db/db.php" method="post">
+            <label for="nombre">Nombre: </label>
+            <input type="text" id="nombre" name="nombre" required><br><br>
+            <label for="apellido">Primer Apellido: </label>
+            <input type="text" name="apellido" id="apellido"><br><br>
+            <label for="email">Email: </label>
+            <input type="email" name="email" id="email" required><br><br>
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" name="telefono" id="telefono"><br><br>
+            <label for="fecha">Fecha: </label>
+            <input type="date" name="fecha" id="fecha"><br><br>
+            <label for="hora">Hora de envio:</label>
+            <input type="time" name="hora" id="hora"><br><br>
+            <label for="file">Sube tu CV: </label>
+            <input type="file" name="file" id="file" class="subir"><br><br>
+            <label for="mensaje">Mensaje: </label>
+            <textarea name="mensaje" id="mensaje" cols="50" rows="5" required placeholder="Comentario"></textarea><br><br>
+            <input type="submit" value="Enviar" class="enviar">
+            <input type="reset" value="Borrar" class="borrar">
+        </form>
+    </section>
+    <footer>
+        <p>Vicente Arce Bailén 2025</p>
+        <p>Email: vicente2020@gmail.com</p>
+        <p>Telefono: 692 806 621</p>
+    </footer>
+</body>
+</html>

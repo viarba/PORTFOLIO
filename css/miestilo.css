@@ -1,0 +1,165 @@
+body {
+    background-color: #f4f4f4;
+    color: #d51a1a;
+    padding: 10px;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+    background-color: #232020;
+    border-radius: 10px;
+
+}
+header img{
+    border-radius: 100px;
+    margin: 15px 0;
+}
+
+.navegacion{
+    display: flex;
+    list-style: none;
+    flex-direction: column-reverse;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 15px;
+    margin-right: 35px;
+    
+}
+.navegacion a {
+    text-decoration: none;
+    color: #d51a1a;
+}
+.proyectos{
+    background: #d9fc8c;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+
+
+}
+.proyectos h2{
+    display: flex;
+    justify-content: center;
+}
+
+section{
+    background: #d9fc8c;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+section h2{
+    display: flex;
+    justify-content: center;
+}
+
+th, td {
+    padding: 10px;
+    border: 3px solid #000000;
+}
+
+th {
+    background: #7fc9ff;
+    color: rgb(0, 0, 0);
+}
+
+input, textarea {
+    width: 70%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid black;
+}
+
+.subir{
+    cursor: pointer;
+    color: black;
+}
+
+.enviar{
+    width: 150px;
+    cursor: pointer;
+    background: green;
+    color: white;
+    border: none;
+}
+
+.borrar{
+    width: 150px;
+    cursor: pointer;
+    background: red;
+    color: white;
+    border: none;
+
+}
+
+
+footer{
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+    background-color: #232020;
+    border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+
+    .navegacion {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    header img {
+        width: 90%;
+        height: auto;
+    }
+
+    section {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        font-size: 8px;
+    }
+
+    input, textarea {
+        font-size: 9px;
+    }
+
+
+}
+
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+    section {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    table {
+        font-size: 15px;
+    }
+
+    input, textarea {
+        font-size: 14px;
+    }
+
+}
+
+@media (min-width: 901px) {
+
+    section {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+}
+
+
